@@ -1,0 +1,6 @@
+{
+  "name": "Seletor Inteligente de Capa de Vídeo",
+  "description": "Extraia e analise localmente os melhores frames de seus vídeos para criar a capa perfeita, identificando rostos, nitidez, expressões e iluminação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
